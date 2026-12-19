@@ -1,0 +1,93 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Rate Your Meal | MessMate</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+    <header>
+        <nav>
+            <div class="logo">
+                <h1>MessMate 🍽️</h1>
+                <p>Your Hostel Food Companion</p>
+            </div>
+
+            <ul>
+                <li><a href="MessMate.html">Home</a></li>
+                <li><a href="today.html">Today's Menu</a></li>
+                <li><a href="weekly.html">Weekly Menu</a></li>
+                <li><a href="rate.html">Rate Your Meal</a></li>
+                <li><a href="reviews.html">Reviews</a></li>
+            </ul>
+
+            <p class="hostel-name">ABES Girls' Hostel</p>
+        </nav>
+    </header>
+
+    <main>
+
+        <section class="rating-heading">
+            <p class="tagline">YOUR OPINION MATTERS!</p>
+            <h2>Rate Your Meal ⭐</h2>
+            <p>Help us make your hostel dining experience better.</p>
+        </section>
+
+        <section class="rating-section">
+
+            <form action="thank-you.html" method="get">
+
+                <h2>Share Your Experience</h2>
+
+                <label for="meal">Select Your Meal</label>
+
+                <select id="meal" name="meal" required>
+                    <option value="">Choose a meal</option>
+                    <option value="Breakfast">Breakfast</option>
+                    <option value="Lunch">Lunch</option>
+                    <option value="Snacks">Evening Snacks</option>
+                    <option value="Dinner">Dinner</option>
+                </select>
+
+                <label for="rating">How would you rate your meal?</label>
+
+                <select id="rating" name="rating" required>
+                    <option value="">Select your rating</option>
+                    <option value="5">⭐⭐⭐⭐⭐ Excellent</option>
+                    <option value="4">⭐⭐⭐⭐ Very Good</option>
+                    <option value="3">⭐⭐⭐ Average</option>
+                    <option value="2">⭐⭐ Poor</option>
+                    <option value="1">⭐ Needs Improvement</option>
+                </select>
+
+                <label for="feedback">Write Your Feedback</label>
+
+                <textarea
+                    id="feedback"
+                    name="feedback"
+                    rows="5"
+                    placeholder="Tell us about your food experience..."
+                    required>
+                </textarea>
+
+                <button type="submit" class="submit-btn">
+                    Submit Feedback →
+                </button>
+
+            </form>
+
+        </section>
+
+    </main>
+
+    <footer>
+        <h3>MessMate 🍽️</h3>
+        <p>Making hostel food experiences better!</p>
+        <p>© 2026 MessMate | ABES Girls' Hostel</p>
+    </footer>
+
+</body>
+</html>

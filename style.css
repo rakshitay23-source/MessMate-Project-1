@@ -1,0 +1,670 @@
+
+/* BASIC SETTINGS */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f5faf6;
+    color: #263b2d;
+    line-height: 1.6;
+}
+
+/* NAVIGATION BAR */
+header {
+    background-color: white;
+    padding: 18px 5%;
+    box-shadow: 0 2px 12px rgba(0, 0, 0, 0.06);
+}
+
+nav {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 20px;
+}
+
+.logo h1 {
+    color: #187342;
+    font-size: 27px;
+}
+
+.logo p {
+    font-size: 12px;
+    color: #718075;
+}
+
+nav ul {
+    display: flex;
+    list-style: none;
+    gap: 23px;
+}
+
+nav ul li a {
+    text-decoration: none;
+    color: #263b2d;
+    font-weight: bold;
+    font-size: 14px;
+    transition: 0.3s;
+}
+
+nav ul li a:hover {
+    color: #209653;
+}
+
+.hostel-name {
+    color: #187342;
+    font-weight: bold;
+    font-size: 13px;
+}
+
+/* WELCOME SECTION */
+.welcome {
+    margin: 35px 5%;
+    min-height: 330px;
+    border-radius: 18px;
+    background: linear-gradient(120deg, #dff5e5, #a9dfba);
+    display: flex;
+    align-items: center;
+    padding: 45px;
+}
+
+.welcome-text {
+    max-width: 650px;
+}
+
+.tagline {
+    color: #187342;
+    font-weight: bold;
+    letter-spacing: 2px;
+    font-size: 13px;
+    margin-bottom: 12px;
+}
+
+.welcome h2 {
+    font-size: 42px;
+    color: #173d28;
+    margin-bottom: 15px;
+}
+
+.welcome h2 span {
+    color: #16834b;
+}
+
+.welcome-text > p:not(.tagline) {
+    color: #405d49;
+    font-size: 16px;
+    margin-bottom: 25px;
+}
+
+.main-btn {
+    display: inline-block;
+    background-color: #187342;
+    color: white;
+    padding: 12px 23px;
+    border-radius: 7px;
+    text-decoration: none;
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+.main-btn:hover {
+    background-color: #10552f;
+    transform: translateY(-2px);
+}
+
+/* DASHBOARD SECTION */
+.dashboard {
+    padding: 25px 5% 45px;
+    text-align: center;
+}
+
+.dashboard > h2 {
+    font-size: 30px;
+    color: #173d28;
+}
+
+.section-subtitle {
+    color: #718075;
+    margin: 8px 0 30px;
+}
+
+.card-container {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 20px;
+}
+
+.dashboard-card {
+    background-color: white;
+    padding: 28px 18px;
+    border-radius: 13px;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.06);
+    transition: 0.3s;
+}
+
+.dashboard-card:hover {
+    transform: translateY(-7px);
+    box-shadow: 0 9px 22px rgba(0, 0, 0, 0.1);
+}
+
+.card-icon {
+    font-size: 35px;
+    margin-bottom: 12px;
+}
+
+.dashboard-card h3 {
+    color: #187342;
+    margin-bottom: 10px;
+}
+
+.dashboard-card p {
+    color: #718075;
+    font-size: 14px;
+    min-height: 65px;
+}
+
+.dashboard-card a {
+    display: inline-block;
+    margin-top: 15px;
+    color: #187342;
+    font-weight: bold;
+    text-decoration: none;
+}
+
+.dashboard-card a:hover {
+    text-decoration: underline;
+}
+
+/* TODAY'S SPECIAL */
+.special {
+    margin: 10px 5% 45px;
+    padding: 28px;
+    text-align: center;
+    background-color: #e3f4e8;
+    border-radius: 13px;
+}
+
+.special h2 {
+    color: #187342;
+    margin-bottom: 8px;
+}
+
+.special p {
+    margin-bottom: 15px;
+}
+
+.special a {
+    color: #187342;
+    font-weight: bold;
+    text-decoration: none;
+}
+
+/* FOOTER */
+footer {
+    background-color: #173d28;
+    color: white;
+    text-align: center;
+    padding: 25px;
+}
+
+footer h3 {
+    margin-bottom: 8px;
+}
+
+footer p {
+    font-size: 13px;
+    color: #d5e9db;
+    margin-top: 5px;
+}
+
+/* MOBILE RESPONSIVENESS */
+@media (max-width: 900px) {
+    nav {
+        flex-wrap: wrap;
+    }
+
+    nav ul {
+        flex-wrap: wrap;
+    }
+
+    .card-container {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+@media (max-width: 550px) {
+    .welcome {
+        padding: 28px;
+    }
+
+    .welcome h2 {
+        font-size: 30px;
+    }
+
+    .card-container {
+        grid-template-columns: 1fr;
+    }
+}
+
+/* TODAY'S MENU PAGE */
+
+.menu-heading {
+    text-align: center;
+    padding: 55px 20px 35px;
+}
+
+.menu-heading h2 {
+    font-size: 36px;
+    color: #173d28;
+    margin: 10px 0;
+}
+
+.menu-heading > p:not(.tagline) {
+    color: #718075;
+}
+
+.friday-label {
+    display: inline-block;
+    background-color: #dff5e5;
+    color: #187342;
+    padding: 7px 20px;
+    border-radius: 20px;
+    font-weight: bold;
+    margin-top: 18px;
+}
+
+.meal-container {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 22px;
+    padding: 20px 5% 50px;
+}
+
+.meal-card {
+    background-color: white;
+    padding: 28px 22px;
+    border-radius: 15px;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.06);
+    border-top: 4px solid #209653;
+    transition: 0.3s;
+}
+
+.meal-card:hover {
+    transform: translateY(-6px);
+    box-shadow: 0 9px 22px rgba(0,0,0,0.1);
+}
+
+.meal-emoji {
+    font-size: 38px;
+    margin-bottom: 12px;
+}
+
+.meal-card h3 {
+    color: #187342;
+    font-size: 21px;
+}
+
+.meal-time {
+    color: #87958b;
+    font-size: 13px;
+    margin: 5px 0 18px;
+}
+
+.meal-card ul {
+    list-style: none;
+}
+
+.meal-card ul li {
+    padding: 9px 0;
+    border-bottom: 1px solid #edf2ee;
+    color: #405d49;
+}
+
+.meal-card ul li::before {
+    content: "✓ ";
+    color: #209653;
+    font-weight: bold;
+}
+
+.menu-bottom {
+    margin: 0 5% 45px;
+    padding: 35px 20px;
+    text-align: center;
+    background-color: #e3f4e8;
+    border-radius: 15px;
+}
+
+.menu-bottom h2 {
+    color: #173d28;
+    margin-bottom: 10px;
+}
+
+.menu-bottom p {
+    color: #718075;
+    margin-bottom: 20px;
+}
+
+/* Responsive meal cards */
+@media (max-width: 900px) {
+    .meal-container {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+@media (max-width: 550px) {
+    .meal-container {
+        grid-template-columns: 1fr;
+    }
+}
+
+/* WEEKLY MENU PAGE */
+
+.weekly-heading {
+    text-align: center;
+    padding: 50px 20px 30px;
+}
+
+.weekly-heading h2 {
+    color: #173d28;
+    font-size: 36px;
+    margin: 10px 0;
+}
+
+.weekly-heading > p:not(.tagline) {
+    color: #718075;
+}
+
+.weekly-content {
+    padding: 10px 5% 50px;
+}
+
+.table-wrapper {
+    overflow-x: auto;
+    background-color: white;
+    border-radius: 14px;
+    box-shadow: 0 4px 18px rgba(0,0,0,0.06);
+}
+
+.table-wrapper table {
+    width: 100%;
+    border-collapse: collapse;
+    min-width: 750px;
+}
+
+.table-wrapper th {
+    background-color: #187342;
+    color: white;
+    padding: 18px 12px;
+    text-align: center;
+}
+
+.table-wrapper td {
+    padding: 17px 12px;
+    text-align: center;
+    border-bottom: 1px solid #edf2ee;
+    color: #405d49;
+}
+
+.table-wrapper tbody tr:hover {
+    background-color: #f0faf3;
+}
+
+.table-wrapper td:first-child {
+    font-weight: bold;
+    color: #187342;
+}
+
+.table-wrapper .friday-row {
+    background-color: #e3f4e8;
+    font-weight: bold;
+}
+
+.weekly-note {
+    margin-top: 30px;
+    padding: 30px;
+    text-align: center;
+    background-color: #e3f4e8;
+    border-radius: 14px;
+}
+
+.weekly-note h3 {
+    color: #187342;
+    margin-bottom: 10px;
+}
+
+.weekly-note p {
+    color: #526b59;
+    margin-bottom: 20px;
+}
+
+/* RATE YOUR MEAL PAGE */
+
+.rating-heading {
+    text-align: center;
+    padding: 45px 20px 25px;
+}
+
+.rating-heading h2 {
+    font-size: 36px;
+    color: #173d28;
+    margin: 10px 0;
+}
+
+.rating-heading > p:not(.tagline) {
+    color: #718075;
+}
+
+.rating-section {
+    max-width: 650px;
+    margin: 15px auto 55px;
+    padding: 35px;
+    background-color: white;
+    border-radius: 16px;
+    box-shadow: 0 5px 20px rgba(0,0,0,0.07);
+}
+
+.rating-section form h2 {
+    color: #187342;
+    text-align: center;
+    margin-bottom: 28px;
+}
+
+.rating-section label {
+    display: block;
+    font-weight: bold;
+    color: #263b2d;
+    margin: 20px 0 8px;
+}
+
+.rating-section select,
+.rating-section textarea {
+    width: 100%;
+    padding: 13px;
+    border: 1px solid #d8e5db;
+    border-radius: 7px;
+    font-family: Arial, sans-serif;
+    font-size: 14px;
+    background-color: #f9fcfa;
+    outline: none;
+}
+
+.rating-section select:focus,
+.rating-section textarea:focus {
+    border-color: #209653;
+}
+
+.rating-section textarea {
+    resize: vertical;
+}
+
+.submit-btn {
+    width: 100%;
+    margin-top: 25px;
+    padding: 14px;
+    border: none;
+    border-radius: 7px;
+    background-color: #187342;
+    color: white;
+    font-size: 16px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.submit-btn:hover {
+    background-color: #10552f;
+}
+
+@media (max-width: 700px) {
+    .rating-section {
+        margin: 15px 5% 40px;
+        padding: 25px;
+    }
+}
+
+/* THANK YOU PAGE */
+
+.thank-you-section {
+    min-height: 550px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 40px 20px;
+}
+
+.thank-you-card {
+    max-width: 650px;
+    width: 100%;
+    padding: 55px 35px;
+    background-color: white;
+    border-radius: 20px;
+    text-align: center;
+    box-shadow: 0 8px 30px rgba(0,0,0,0.08);
+    border-top: 5px solid #209653;
+}
+
+.success-emoji {
+    font-size: 75px;
+    margin-bottom: 15px;
+}
+
+.thank-you-card h1 {
+    font-size: 42px;
+    color: #187342;
+    margin-bottom: 12px;
+}
+
+.thank-you-card h2 {
+    color: #263b2d;
+    font-size: 21px;
+    margin-bottom: 18px;
+}
+
+.thank-you-card p {
+    color: #718075;
+    margin-bottom: 12px;
+}
+
+.thank-you-card .main-btn {
+    margin-top: 22px;
+}
+
+@media (max-width: 550px) {
+    .thank-you-card {
+        padding: 35px 20px;
+    }
+
+    .thank-you-card h1 {
+        font-size: 34px;
+    }
+}
+
+/* STUDENT REVIEWS PAGE */
+
+.reviews-heading {
+    text-align: center;
+    padding: 50px 20px 35px;
+}
+
+.reviews-heading h2 {
+    font-size: 36px;
+    color: #173d28;
+    margin: 10px 0;
+}
+
+.reviews-heading > p:not(.tagline) {
+    color: #718075;
+}
+
+.reviews-container {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 25px;
+    padding: 15px 10% 45px;
+}
+
+.review-card {
+    background-color: white;
+    padding: 30px;
+    border-radius: 14px;
+    box-shadow: 0 4px 18px rgba(0,0,0,0.06);
+    border-left: 4px solid #209653;
+    transition: 0.3s;
+}
+
+.review-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 9px 22px rgba(0,0,0,0.1);
+}
+
+.review-stars {
+    font-size: 19px;
+    margin-bottom: 15px;
+}
+
+.review-card h3 {
+    color: #187342;
+    margin-bottom: 12px;
+}
+
+.review-card p {
+    color: #526b59;
+    line-height: 1.8;
+    margin-bottom: 18px;
+}
+
+.review-card span {
+    color: #87958b;
+    font-size: 13px;
+    font-weight: bold;
+}
+
+.review-bottom {
+    margin: 10px 5% 45px;
+    padding: 35px 20px;
+    background-color: #e3f4e8;
+    border-radius: 14px;
+    text-align: center;
+}
+
+.review-bottom h2 {
+    color: #173d28;
+    margin-bottom: 10px;
+}
+
+.review-bottom p {
+    color: #526b59;
+    margin-bottom: 20px;
+}
+
+@media (max-width: 650px) {
+    .reviews-container {
+        grid-template-columns: 1fr;
+        padding-left: 5%;
+        padding-right: 5%;
+    }
+}
